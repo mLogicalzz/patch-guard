@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+*.log
+*.tmp
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+dist/
+*.zip
+SHA256SUMS

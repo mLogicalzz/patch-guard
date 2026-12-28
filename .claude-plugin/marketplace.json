@@ -1,0 +1,8 @@
+{
+  "name": "patch-guard",
+  "owner": { "name": "Patch Guard contributors" },
+  "description": "Marketplace for the Patch Guard plugin.",
+  "plugins": [
+    { "name": "patch-guard", "source": "./", "description": "Code, security, bug, performance and quality reviews." }
+  ]
+}
